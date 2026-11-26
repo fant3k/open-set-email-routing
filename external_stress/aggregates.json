@@ -1,0 +1,560 @@
+{
+  "snapshot_sha256": "cc329eba94b96163b8034761b35aa7d63692767cb6c561b5ce262cbd1f0ceb35",
+  "flow": {
+    "public-vc-wg": {
+      "headings": 281,
+      "empty": 1,
+      "cross_list": 15,
+      "historical": 42,
+      "repeats": 128,
+      "retained": 95
+    },
+    "public-swicg": {
+      "headings": 169,
+      "empty": 1,
+      "repeats": 21,
+      "retained": 128,
+      "cross_list": 1,
+      "historical": 18
+    },
+    "public-credentials": {
+      "headings": 324,
+      "repeats": 58,
+      "retained": 188,
+      "cross_list": 17,
+      "historical": 61
+    },
+    "public-ixml": {
+      "headings": 109,
+      "repeats": 9,
+      "retained": 88,
+      "cross_list": 1,
+      "historical": 11
+    },
+    "public-did-wg": {
+      "headings": 74,
+      "cross_list": 4,
+      "repeats": 2,
+      "retained": 36,
+      "historical": 32
+    },
+    "public-publishingcg": {
+      "headings": 176,
+      "historical": 24,
+      "repeats": 47,
+      "retained": 104,
+      "cross_list": 1
+    },
+    "w3c-wai-ig": {
+      "headings": 51,
+      "repeats": 10,
+      "retained": 39,
+      "cross_list": 2
+    },
+    "public-webrtc": {
+      "headings": 190,
+      "repeats": 5,
+      "retained": 170,
+      "historical": 15
+    },
+    "public-webapps": {
+      "headings": 27,
+      "repeats": 2,
+      "retained": 20,
+      "historical": 5
+    },
+    "www-style": {
+      "headings": 110,
+      "repeats": 6,
+      "retained": 66,
+      "historical": 38
+    },
+    "public-media-wg": {
+      "headings": 37,
+      "repeats": 3,
+      "retained": 13,
+      "historical": 21
+    },
+    "public-webfonts-wg": {
+      "headings": 51,
+      "repeats": 2,
+      "retained": 25,
+      "historical": 24
+    },
+    "public-privacy": {
+      "headings": 58,
+      "repeats": 2,
+      "retained": 48,
+      "historical": 8
+    },
+    "public-json-ld-wg": {
+      "headings": 39,
+      "repeats": 9,
+      "retained": 12,
+      "historical": 16,
+      "cross_list": 2
+    },
+    "public-gpu": {
+      "headings": 6,
+      "repeats": 0,
+      "retained": 5,
+      "cross_list": 1
+    },
+    "www-international": {
+      "headings": 43,
+      "historical": 22,
+      "repeats": 14,
+      "retained": 7
+    },
+    "public-audio": {
+      "headings": 3,
+      "historical": 2,
+      "repeats": 0,
+      "retained": 1
+    },
+    "www-svg": {
+      "headings": 40,
+      "repeats": 7,
+      "retained": 11,
+      "historical": 22
+    }
+  },
+  "policies": {
+    "confidence": {
+      "known": {
+        "n": 132,
+        "accepted": 115,
+        "errors": 4,
+        "coverage": 0.8712121212121212,
+        "risk": 0.034782608695652174
+      },
+      "unseen": {
+        "n": 677,
+        "accepted": 383,
+        "micro": 0.5657311669128509,
+        "macro": 0.5575532856083623
+      },
+      "by_list": {
+        "public-webrtc": {
+          "n": 170,
+          "accepted": 109,
+          "rate": 0.6411764705882353
+        },
+        "public-gpu": {
+          "n": 5,
+          "accepted": 3,
+          "rate": 0.6
+        },
+        "public-did-wg": {
+          "n": 36,
+          "accepted": 16,
+          "rate": 0.4444444444444444
+        },
+        "public-vc-wg": {
+          "n": 95,
+          "accepted": 48,
+          "rate": 0.5052631578947369
+        },
+        "public-publishingcg": {
+          "n": 104,
+          "accepted": 73,
+          "rate": 0.7019230769230769
+        },
+        "public-json-ld-wg": {
+          "n": 12,
+          "accepted": 2,
+          "rate": 0.16666666666666666
+        },
+        "public-swicg": {
+          "n": 128,
+          "accepted": 67,
+          "rate": 0.5234375
+        },
+        "public-rdf-star": {
+          "n": 0,
+          "accepted": 0,
+          "rate": null
+        },
+        "public-webfonts-wg": {
+          "n": 25,
+          "accepted": 15,
+          "rate": 0.6
+        },
+        "public-media-wg": {
+          "n": 13,
+          "accepted": 6,
+          "rate": 0.46153846153846156
+        },
+        "public-audio": {
+          "n": 1,
+          "accepted": 1,
+          "rate": 1.0
+        },
+        "public-ixml": {
+          "n": 88,
+          "accepted": 43,
+          "rate": 0.48863636363636365
+        }
+      },
+      "meets_all_targets": false,
+      "bootstrap95": {
+        "micro": [
+          0.48850549282880684,
+          0.6262260583620038
+        ],
+        "macro": [
+          0.4477250381820133,
+          0.6763927945058876
+        ]
+      },
+      "leave_one_out": {
+        "public-webrtc": {
+          "micro": 0.5404339250493096,
+          "macro": 0.549190967110375
+        },
+        "public-gpu": {
+          "micro": 0.5654761904761905,
+          "macro": 0.5533086141691985
+        },
+        "public-did-wg": {
+          "micro": 0.5725429017160687,
+          "macro": 0.5688641697247541
+        },
+        "public-vc-wg": {
+          "micro": 0.5756013745704467,
+          "macro": 0.5627822983797248
+        },
+        "public-publishingcg": {
+          "micro": 0.5410122164048866,
+          "macro": 0.5431163064768908
+        },
+        "public-json-ld-wg": {
+          "micro": 0.5729323308270676,
+          "macro": 0.5966419475025319
+        },
+        "public-swicg": {
+          "micro": 0.575591985428051,
+          "macro": 0.5609648641691984
+        },
+        "public-webfonts-wg": {
+          "micro": 0.5644171779141104,
+          "macro": 0.5533086141691985
+        },
+        "public-media-wg": {
+          "micro": 0.5677710843373494,
+          "macro": 0.5671547680153524
+        },
+        "public-audio": {
+          "micro": 0.5650887573964497,
+          "macro": 0.5133086141691985
+        },
+        "public-ixml": {
+          "micro": 0.5772495755517827,
+          "macro": 0.5644449778055621
+        }
+      }
+    },
+    "matched_confidence": {
+      "known": {
+        "n": 132,
+        "accepted": 109,
+        "errors": 3,
+        "coverage": 0.8257575757575758,
+        "risk": 0.027522935779816515
+      },
+      "unseen": {
+        "n": 677,
+        "accepted": 259,
+        "micro": 0.3825701624815362,
+        "macro": 0.39242716929847526
+      },
+      "by_list": {
+        "public-webrtc": {
+          "n": 170,
+          "accepted": 71,
+          "rate": 0.4176470588235294
+        },
+        "public-gpu": {
+          "n": 5,
+          "accepted": 2,
+          "rate": 0.4
+        },
+        "public-did-wg": {
+          "n": 36,
+          "accepted": 6,
+          "rate": 0.16666666666666666
+        },
+        "public-vc-wg": {
+          "n": 95,
+          "accepted": 31,
+          "rate": 0.3263157894736842
+        },
+        "public-publishingcg": {
+          "n": 104,
+          "accepted": 59,
+          "rate": 0.5673076923076923
+        },
+        "public-json-ld-wg": {
+          "n": 12,
+          "accepted": 1,
+          "rate": 0.08333333333333333
+        },
+        "public-swicg": {
+          "n": 128,
+          "accepted": 44,
+          "rate": 0.34375
+        },
+        "public-rdf-star": {
+          "n": 0,
+          "accepted": 0,
+          "rate": null
+        },
+        "public-webfonts-wg": {
+          "n": 25,
+          "accepted": 11,
+          "rate": 0.44
+        },
+        "public-media-wg": {
+          "n": 13,
+          "accepted": 3,
+          "rate": 0.23076923076923078
+        },
+        "public-audio": {
+          "n": 1,
+          "accepted": 1,
+          "rate": 1.0
+        },
+        "public-ixml": {
+          "n": 88,
+          "accepted": 30,
+          "rate": 0.3409090909090909
+        }
+      },
+      "meets_all_targets": false,
+      "bootstrap95": {
+        "micro": [
+          0.3066893680763603,
+          0.453016184207716
+        ],
+        "macro": [
+          0.27196596116614413,
+          0.5423271684250872
+        ]
+      },
+      "leave_one_out": {
+        "public-webrtc": {
+          "micro": 0.3708086785009862,
+          "macro": 0.38990518034596977
+        },
+        "public-gpu": {
+          "micro": 0.38244047619047616,
+          "macro": 0.3916698862283227
+        },
+        "public-did-wg": {
+          "micro": 0.39469578783151327,
+          "macro": 0.4150032195616561
+        },
+        "public-vc-wg": {
+          "micro": 0.3917525773195876,
+          "macro": 0.3990383072809543
+        },
+        "public-publishingcg": {
+          "micro": 0.34904013961605584,
+          "macro": 0.3749391169975535
+        },
+        "public-json-ld-wg": {
+          "micro": 0.3879699248120301,
+          "macro": 0.42333655289498945
+        },
+        "public-swicg": {
+          "micro": 0.39162112932604737,
+          "macro": 0.39729488622832276
+        },
+        "public-webfonts-wg": {
+          "micro": 0.3803680981595092,
+          "macro": 0.3876698862283227
+        },
+        "public-media-wg": {
+          "micro": 0.3855421686746988,
+          "macro": 0.4085929631513997
+        },
+        "public-audio": {
+          "micro": 0.3816568047337278,
+          "macro": 0.3316698862283228
+        },
+        "public-ixml": {
+          "micro": 0.38879456706281834,
+          "macro": 0.3975789771374137
+        }
+      }
+    },
+    "two_stage": {
+      "known": {
+        "n": 132,
+        "accepted": 103,
+        "errors": 1,
+        "coverage": 0.7803030303030303,
+        "risk": 0.009708737864077669
+      },
+      "unseen": {
+        "n": 677,
+        "accepted": 216,
+        "micro": 0.3190546528803545,
+        "macro": 0.23576261536919782
+      },
+      "by_list": {
+        "public-webrtc": {
+          "n": 170,
+          "accepted": 39,
+          "rate": 0.22941176470588234
+        },
+        "public-gpu": {
+          "n": 5,
+          "accepted": 1,
+          "rate": 0.2
+        },
+        "public-did-wg": {
+          "n": 36,
+          "accepted": 6,
+          "rate": 0.16666666666666666
+        },
+        "public-vc-wg": {
+          "n": 95,
+          "accepted": 24,
+          "rate": 0.25263157894736843
+        },
+        "public-publishingcg": {
+          "n": 104,
+          "accepted": 65,
+          "rate": 0.625
+        },
+        "public-json-ld-wg": {
+          "n": 12,
+          "accepted": 0,
+          "rate": 0.0
+        },
+        "public-swicg": {
+          "n": 128,
+          "accepted": 43,
+          "rate": 0.3359375
+        },
+        "public-rdf-star": {
+          "n": 0,
+          "accepted": 0,
+          "rate": null
+        },
+        "public-webfonts-wg": {
+          "n": 25,
+          "accepted": 10,
+          "rate": 0.4
+        },
+        "public-media-wg": {
+          "n": 13,
+          "accepted": 1,
+          "rate": 0.07692307692307693
+        },
+        "public-audio": {
+          "n": 1,
+          "accepted": 0,
+          "rate": 0.0
+        },
+        "public-ixml": {
+          "n": 88,
+          "accepted": 27,
+          "rate": 0.3068181818181818
+        }
+      },
+      "meets_all_targets": false,
+      "bootstrap95": {
+        "micro": [
+          0.22773588804912612,
+          0.4388265992318982
+        ],
+        "macro": [
+          0.1386789222246934,
+          0.34343643022808296
+        ]
+      },
+      "leave_one_out": {
+        "public-webrtc": {
+          "micro": 0.34911242603550297,
+          "macro": 0.23639770043552938
+        },
+        "public-gpu": {
+          "micro": 0.31994047619047616,
+          "macro": 0.23933887690611763
+        },
+        "public-did-wg": {
+          "micro": 0.32761310452418096,
+          "macro": 0.24267221023945096
+        },
+        "public-vc-wg": {
+          "micro": 0.32989690721649484,
+          "macro": 0.23407571901138077
+        },
+        "public-publishingcg": {
+          "micro": 0.26352530541012215,
+          "macro": 0.19683887690611762
+        },
+        "public-json-ld-wg": {
+          "micro": 0.324812030075188,
+          "macro": 0.2593388769061176
+        },
+        "public-swicg": {
+          "micro": 0.3151183970856102,
+          "macro": 0.22574512690611762
+        },
+        "public-webfonts-wg": {
+          "micro": 0.3159509202453988,
+          "macro": 0.2193388769061176
+        },
+        "public-media-wg": {
+          "micro": 0.32379518072289154,
+          "macro": 0.2516465692138099
+        },
+        "public-audio": {
+          "micro": 0.31952662721893493,
+          "macro": 0.2593388769061176
+        },
+        "public-ixml": {
+          "micro": 0.32088285229202035,
+          "macro": 0.22865705872429945
+        }
+      }
+    }
+  },
+  "two_stage_minus_control": {
+    "matched_confidence": {
+      "macro": {
+        "estimate": -0.15666455392927744,
+        "ci95": [
+          -0.34127102711881424,
+          -0.03858675028883308
+        ]
+      },
+      "micro": {
+        "estimate": -0.06351550960118169,
+        "ci95": [
+          -0.13619876173207188,
+          0.004525789791401138
+        ]
+      }
+    },
+    "confidence": {
+      "macro": {
+        "estimate": -0.3217906702391644,
+        "ci95": [
+          -0.4776988014467785,
+          -0.20772679127053947
+        ]
+      },
+      "micro": {
+        "estimate": -0.24667651403249635,
+        "ci95": [
+          -0.3433451256134183,
+          -0.1543616234212335
+        ]
+      }
+    }
+  }
+}

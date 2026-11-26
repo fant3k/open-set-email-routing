@@ -1,0 +1,35 @@
+{
+  "registered_utc": "2026-11-26T12:53:33.041083+00:00",
+  "lists": {
+    "public-webrtc": "Real-time communications",
+    "public-webgpu": "GPU computing",
+    "public-did-wg": "Decentralized identifiers",
+    "public-vc-wg": "Verifiable credentials",
+    "public-publishingcg": "Digital publishing",
+    "public-json-ld-wg": "Linked data serialization",
+    "public-swicg": "Social web",
+    "public-rdf-star": "RDF semantics",
+    "public-webfonts-wg": "Web fonts",
+    "public-media-wg": "Media APIs",
+    "public-audio": "Audio processing",
+    "public-ixml": "Grammar and parsing"
+  },
+  "history": "All indexed periods of 2025 for new lists; all original historical and prospective 2025 pages",
+  "test": "All complete indexed periods wholly within January\u2013September 2026. No list substitutions; report empty lists. Missing period from inventory means no indexed data; fetch/parse failures block completion.",
+  "inclusion": "Redacted h2.heading within main.messages-list only. Use original clean_subject. Pool all 2026 headings across the original seven and new lists. Exclude empty, then any historical match, then all normalized keys in multiple lists; collapse within-list repeats. Count headings by exclusion reason.",
+  "analysis": "Primary unseen panel: new lists only. Known panel: original four after pooled exclusions. Original three unseen participate only in exclusion. Micro pools subjects; macro gives each nonempty new list equal weight. Compare original confidence, validation-coverage-matched confidence and joint confidence+similarity on identical rows. Original goals: known micro coverage >=70%, accepted known error <=10%, unseen micro false acceptance <=20%; also show macro. Paired list bootstrap percentile intervals (10000 draws, seed 2026) for unseen rates and joint minus matched, plus leave-one-new-list-out. Conditional on enrolled lists; no production inference.",
+  "thresholds": {
+    "confidence": 0.58,
+    "similarity": 0.5233131647109985,
+    "matched_confidence": 0.6933586681763831
+  },
+  "sha256": {
+    "results/router.joblib": "e2d382410f03009b8548f545a41bc58143046c4810b4c8fee23dbfb2ff8525eb",
+    "results/novelty_index.npz": "bc1d046589080ea5e08a3f16b502d40205c756fa3ae28fd7838480abd6163b8a",
+    "results/open_set.json": "d93a1171d2da48b8bdc7848ee86874324a14787251e75f55f126aad83f8462f1",
+    "data/encoder/tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+    "data/encoder/model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+    "reference/open_checksums.json": "a9327b74460cb608a087392f653509513cc0d14dd56e918777cab4760e012cb6",
+    "reference/page_checksums.json": "84564692e6d3ea7b5cd0bd308a961d9cea369b5b285a426114b6c94a3c3386e2"
+  }
+}

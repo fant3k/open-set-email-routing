@@ -1,0 +1,1 @@
+{"platform": "Darwin", "machine": "arm64", "sklearn": "1.9.1", "differing_predictions": {"2019": {"majority": 0, "keywords": 0, "word": 0, "combined": 0, "tagged": 0, "shuffled": 2}, "2022": {"majority": 0, "keywords": 0, "word": 0, "combined": 0, "tagged": 0, "shuffled": 1}, "2025": {"majority": 0, "keywords": 0, "word": 0, "combined": 0, "tagged": 0, "shuffled": 0}}}

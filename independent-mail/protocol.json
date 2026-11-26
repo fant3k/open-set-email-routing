@@ -1,0 +1,37 @@
+{
+  "registered": "2026-11-26T12:58:05.979330+00:00",
+  "lists": {
+    "debian-accessibility": "near",
+    "debian-i18n": "near",
+    "debian-www": "near",
+    "debian-python": "far",
+    "debian-boot": "far"
+  },
+  "period": "All indexed months Jan-Sep 2026. All available monthly indexes in 2025 as pooled history. Record unavailable months. No list substitutions based on size or scores.",
+  "source": "Public Debian monthly subject-sorted indexes only, including pagination. Extract grouped subject headings only. Never follow message links. Redact addresses and links, normalize using frozen clean_subject. No HTML, authors or raw headings persisted.",
+  "dedup": "Drop empty keys, then any normalized match to all frozen local W3C historical, prospective and external-panel pages, then any Debian 2025 match, then all cross-list matches; collapse remaining within-list repeats.",
+  "analysis": "All Debian destinations unseen. Every route is a false acceptance. Report per-list counts, pooled micro and unweighted nonempty-list macro. Primary joint confidence+similarity; confidence-only comparator. Fixed original unseen micro <=20%. Known coverage >=70% and accepted error <=10% unmeasurable here. No tuning.",
+  "sha256": {
+    "results/router.joblib": "e2d382410f03009b8548f545a41bc58143046c4810b4c8fee23dbfb2ff8525eb",
+    "results/novelty_index.npz": "bc1d046589080ea5e08a3f16b502d40205c756fa3ae28fd7838480abd6163b8a",
+    "results/open_set.json": "d93a1171d2da48b8bdc7848ee86874324a14787251e75f55f126aad83f8462f1",
+    "data/encoder/tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+    "data/encoder/model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+    "reference/open_checksums.json": "a9327b74460cb608a087392f653509513cc0d14dd56e918777cab4760e012cb6",
+    "reference/page_checksums.json": "84564692e6d3ea7b5cd0bd308a961d9cea369b5b285a426114b6c94a3c3386e2",
+    "demo.py": "79f985ca470ae2effbb72d6ddf76bc16ca75d8f49ec487bec5c3658721702238",
+    "routing.py": "4dafea417c1e86ad84eb1216e4e3d1741afea87b170791b8ecbe284d0129196c",
+    "label_budget.py": "15882c74e3944aa224566f6558e78262013805290773b10f6a4f020d2f042323",
+    "collect.py": "787f419a4c2fb061173b3c2cd6852b2fc8eeae165a08fdfa908fec8c5d23702a",
+    "external_stress/snapshot.json": "cc329eba94b96163b8034761b35aa7d63692767cb6c561b5ce262cbd1f0ceb35"
+  },
+  "thresholds": {
+    "confidence": 0.58,
+    "similarity": 0.5233131647109985
+  },
+  "parser_clarification": {
+    "utc": "2026-11-26T12:58:47.036826+00:00",
+    "original_registration_sha256": "0b53092425ebf554f5e77d99016eecd2df097d1e8909c619686de52929eba9e6",
+    "rule": "Before scoring, HTML structure shows message links carry author metadata. Extract only the sibling text immediately preceding each top-level ul of messages between index navigation blocks. One subject heading per group; ignore all content of message rows."
+  }
+}

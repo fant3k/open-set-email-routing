@@ -1,0 +1,1015 @@
+{
+  "snapshot": "bc48328f86e160af8e75003f1fafeeb63cfc3ed26c8240937282d19b4cc77eea",
+  "flow": {
+    "train": {
+      "debian-devel": {
+        "indexed": 5397,
+        "empty": 7,
+        "exact_repeat": 362,
+        "near_repeat": 7,
+        "cross_list": 154,
+        "cap_excluded": 3867,
+        "used": 1000
+      },
+      "debian-user": {
+        "indexed": 5166,
+        "empty": 9,
+        "exact_repeat": 823,
+        "near_repeat": 13,
+        "cross_list": 67,
+        "cap_excluded": 3254,
+        "used": 1000
+      },
+      "debian-mentors": {
+        "indexed": 3627,
+        "exact_repeat": 1322,
+        "near_repeat": 86,
+        "cross_list": 78,
+        "cap_excluded": 1141,
+        "used": 1000
+      },
+      "debian-security": {
+        "indexed": 144,
+        "empty": 1,
+        "exact_repeat": 17,
+        "near_repeat": 0,
+        "cross_list": 58,
+        "cap_excluded": 0,
+        "used": 68
+      },
+      "debian-kernel": {
+        "indexed": 9557,
+        "empty": 2,
+        "cross_list": 1557,
+        "historical_only": 7998
+      },
+      "debian-release": {
+        "indexed": 15228,
+        "empty": 2,
+        "historical_only": 14591,
+        "cross_list": 635
+      },
+      "debian-policy": {
+        "indexed": 549,
+        "cross_list": 111,
+        "historical_only": 438
+      },
+      "debian-project": {
+        "indexed": 338,
+        "empty": 1,
+        "historical_only": 284,
+        "cross_list": 53
+      }
+    },
+    "validation": {
+      "debian-devel": {
+        "indexed": 1903,
+        "empty": 2,
+        "cross_list": 102,
+        "exact_repeat": 91,
+        "near_repeat": 4,
+        "historical": 83,
+        "used": 1621
+      },
+      "debian-user": {
+        "indexed": 1432,
+        "empty": 9,
+        "exact_repeat": 216,
+        "near_repeat": 1,
+        "historical": 51,
+        "cross_list": 12,
+        "used": 1143
+      },
+      "debian-mentors": {
+        "indexed": 1456,
+        "exact_repeat": 299,
+        "near_repeat": 9,
+        "historical": 311,
+        "cross_list": 28,
+        "used": 809
+      },
+      "debian-security": {
+        "indexed": 37,
+        "exact_repeat": 2,
+        "near_repeat": 0,
+        "historical": 11,
+        "cross_list": 4,
+        "used": 20
+      },
+      "debian-kernel": {
+        "indexed": 5191,
+        "empty": 1,
+        "historical_only": 2697,
+        "historical": 2448,
+        "cross_list": 45
+      },
+      "debian-release": {
+        "indexed": 7972,
+        "empty": 1,
+        "cross_list": 53,
+        "historical_only": 5820,
+        "historical": 2098
+      },
+      "debian-policy": {
+        "indexed": 193,
+        "empty": 1,
+        "historical": 50,
+        "cross_list": 8,
+        "historical_only": 134
+      },
+      "debian-project": {
+        "indexed": 143,
+        "historical_only": 90,
+        "historical": 21,
+        "cross_list": 32
+      }
+    },
+    "test": {
+      "debian-devel": {
+        "indexed": 1872,
+        "empty": 2,
+        "exact_repeat": 45,
+        "near_repeat": 5,
+        "historical": 75,
+        "cross_list": 33,
+        "used": 1712
+      },
+      "debian-user": {
+        "indexed": 672,
+        "empty": 1,
+        "exact_repeat": 97,
+        "near_repeat": 0,
+        "historical": 42,
+        "cross_list": 8,
+        "used": 524
+      },
+      "debian-mentors": {
+        "indexed": 1289,
+        "exact_repeat": 208,
+        "near_repeat": 4,
+        "historical": 268,
+        "cross_list": 9,
+        "used": 800
+      },
+      "debian-security": {
+        "indexed": 32,
+        "exact_repeat": 2,
+        "near_repeat": 0,
+        "historical": 12,
+        "cross_list": 2,
+        "used": 16
+      },
+      "debian-kernel": {
+        "indexed": 3382,
+        "historical": 1941,
+        "exact_repeat": 224,
+        "near_repeat": 17,
+        "cross_list": 19,
+        "used": 1181
+      },
+      "debian-release": {
+        "indexed": 5326,
+        "historical": 2122,
+        "exact_repeat": 291,
+        "near_repeat": 282,
+        "cross_list": 17,
+        "used": 2614
+      },
+      "debian-policy": {
+        "indexed": 245,
+        "historical": 97,
+        "exact_repeat": 17,
+        "near_repeat": 1,
+        "cross_list": 9,
+        "used": 121
+      },
+      "debian-project": {
+        "indexed": 107,
+        "exact_repeat": 14,
+        "near_repeat": 0,
+        "historical": 13,
+        "cross_list": 11,
+        "used": 69
+      }
+    }
+  },
+  "missing": [
+    [
+      "debian-security",
+      "2022/02",
+      404
+    ],
+    [
+      "debian-project",
+      "2023/05",
+      404
+    ]
+  ],
+  "thresholds": {
+    "confidence": 0.59,
+    "similarity": 0.4082106351852417,
+    "matched": 0.7013312049619601
+  },
+  "validation": {
+    "confidence": {
+      "n": 3593,
+      "accepted": 3122,
+      "errors": 277,
+      "coverage": 0.8689117728917339,
+      "risk": 0.08872517616912236,
+      "coverage_ci": [
+        0.857481203622463,
+        0.8795543400206505
+      ],
+      "risk_ci": [
+        0.07924969284392716,
+        0.09921152029487171
+      ]
+    },
+    "matched": {
+      "n": 3593,
+      "accepted": 2810,
+      "errors": 161,
+      "coverage": 0.7820762593932646,
+      "risk": 0.057295373665480424,
+      "coverage_ci": [
+        0.7682800111945041,
+        0.7952699876604907
+      ],
+      "risk_ci": [
+        0.0492914245058294,
+        0.06650808431129386
+      ]
+    },
+    "joint": {
+      "n": 3593,
+      "accepted": 2810,
+      "errors": 193,
+      "coverage": 0.7820762593932646,
+      "risk": 0.06868327402135231,
+      "coverage_ci": [
+        0.7682800111945041,
+        0.7952699876604907
+      ],
+      "risk_ci": [
+        0.059908721674317184,
+        0.07863549431149744
+      ]
+    },
+    "refer_all": {
+      "n": 3593,
+      "accepted": 0,
+      "errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "coverage_ci": [
+        0,
+        0.00106800893636091
+      ],
+      "risk_ci": null
+    }
+  },
+  "policies": {
+    "confidence": {
+      "by_list": {
+        "debian-devel": {
+          "n": 1712,
+          "accepted": 1562,
+          "errors": 101,
+          "coverage": 0.9123831775700935,
+          "risk": 0.0646606914212548,
+          "coverage_ci": [
+            0.8980500843576594,
+            0.9248697680222185
+          ],
+          "risk_ci": [
+            0.05350108375627045,
+            0.07795632379999802
+          ]
+        },
+        "debian-user": {
+          "n": 524,
+          "accepted": 438,
+          "errors": 7,
+          "coverage": 0.8358778625954199,
+          "risk": 0.01598173515981735,
+          "coverage_ci": [
+            0.801741643323848,
+            0.8651252617245735
+          ],
+          "risk_ci": [
+            0.0077626457377693095,
+            0.03261712955157096
+          ]
+        },
+        "debian-mentors": {
+          "n": 800,
+          "accepted": 753,
+          "errors": 34,
+          "coverage": 0.94125,
+          "risk": 0.0451527224435591,
+          "coverage_ci": [
+            0.9227489166931869,
+            0.9555337250553043
+          ],
+          "risk_ci": [
+            0.032489359538384395,
+            0.06243337227474443
+          ]
+        },
+        "debian-security": {
+          "n": 16,
+          "accepted": 5,
+          "errors": 4,
+          "coverage": 0.3125,
+          "risk": 0.8,
+          "coverage_ci": [
+            0.14164643854782352,
+            0.555956441652587
+          ],
+          "risk_ci": [
+            0.3755346297625348,
+            0.9637758913675682
+          ]
+        },
+        "debian-kernel": {
+          "n": 1181,
+          "accepted": 734,
+          "errors": 734,
+          "coverage": 0.6215071972904318,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.5934938624871285,
+            0.6487326378293433
+          ],
+          "risk_ci": [
+            0.9947936527898096,
+            1
+          ]
+        },
+        "debian-release": {
+          "n": 2614,
+          "accepted": 1441,
+          "errors": 1441,
+          "coverage": 0.5512624330527927,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.5321345673099075,
+            0.5702398523085864
+          ],
+          "risk_ci": [
+            0.9973412592798732,
+            1
+          ]
+        },
+        "debian-policy": {
+          "n": 121,
+          "accepted": 69,
+          "errors": 69,
+          "coverage": 0.5702479338842975,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.48122151539611735,
+            0.6549511964625016
+          ],
+          "risk_ci": [
+            0.947262741810951,
+            1
+          ]
+        },
+        "debian-project": {
+          "n": 69,
+          "accepted": 41,
+          "errors": 41,
+          "coverage": 0.5942028985507246,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.4763588783483712,
+            0.7021109135870254
+          ],
+          "risk_ci": [
+            0.9143324298155726,
+            1
+          ]
+        }
+      },
+      "known": {
+        "n": 3052,
+        "accepted": 2758,
+        "errors": 146,
+        "coverage": 0.9036697247706422,
+        "risk": 0.05293691080493111,
+        "coverage_ci": [
+          0.8926890785584144,
+          0.9136354749905461
+        ],
+        "risk_ci": [
+          0.04518501727711262,
+          0.06193244881633149
+        ],
+        "macro_coverage": 0.7505027600413784,
+        "macro_risk": 0.2314487872561578
+      },
+      "unseen": {
+        "n": 3985,
+        "accepted": 2285,
+        "errors": 2285,
+        "coverage": 0.5734002509410289,
+        "risk": 1.0,
+        "coverage_ci": [
+          0.5579809705662029,
+          0.5886781549065243
+        ],
+        "risk_ci": [
+          0.9983216579698476,
+          0.9999999999999999
+        ],
+        "macro_coverage": 0.5843051156945617,
+        "macro_risk": 1.0
+      },
+      "mixed": {
+        "n": 7037,
+        "accepted": 5043,
+        "errors": 2431,
+        "coverage": 0.7166406138979678,
+        "risk": 0.48205433273844933,
+        "coverage_ci": [
+          0.7059959469387025,
+          0.7270488841134501
+        ],
+        "risk_ci": [
+          0.46828230029626217,
+          0.49585368426420895
+        ],
+        "macro_coverage": 0.66740393786797,
+        "macro_risk": 0.615724393628079
+      },
+      "goals": [
+        true,
+        true,
+        false
+      ],
+      "meets_all": false
+    },
+    "matched": {
+      "by_list": {
+        "debian-devel": {
+          "n": 1712,
+          "accepted": 1499,
+          "errors": 59,
+          "coverage": 0.8755841121495327,
+          "risk": 0.03935957304869913,
+          "coverage_ci": [
+            0.8591036708223657,
+            0.8903828236255967
+          ],
+          "risk_ci": [
+            0.0306357820477035,
+            0.05043827809720695
+          ]
+        },
+        "debian-user": {
+          "n": 524,
+          "accepted": 378,
+          "errors": 2,
+          "coverage": 0.7213740458015268,
+          "risk": 0.005291005291005291,
+          "coverage_ci": [
+            0.6814829195166378,
+            0.7580429951743674
+          ],
+          "risk_ci": [
+            0.0014521857030208585,
+            0.019083716409107106
+          ]
+        },
+        "debian-mentors": {
+          "n": 800,
+          "accepted": 707,
+          "errors": 17,
+          "coverage": 0.88375,
+          "risk": 0.024045261669024046,
+          "coverage_ci": [
+            0.8596826743695961,
+            0.9041495381425478
+          ],
+          "risk_ci": [
+            0.015065995160834537,
+            0.03816874284034221
+          ]
+        },
+        "debian-security": {
+          "n": 16,
+          "accepted": 2,
+          "errors": 1,
+          "coverage": 0.125,
+          "risk": 0.5,
+          "coverage_ci": [
+            0.03497748774324158,
+            0.3602282726575794
+          ],
+          "risk_ci": [
+            0.09453120573423457,
+            0.9054687942657654
+          ]
+        },
+        "debian-kernel": {
+          "n": 1181,
+          "accepted": 466,
+          "errors": 466,
+          "coverage": 0.39458086367485184,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.3670904976968016,
+            0.42275480342235683
+          ],
+          "risk_ci": [
+            0.9918239253931826,
+            1
+          ]
+        },
+        "debian-release": {
+          "n": 2614,
+          "accepted": 1028,
+          "errors": 1028,
+          "coverage": 0.3932670237184392,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.37471104247676473,
+            0.4121362480190576
+          ],
+          "risk_ci": [
+            0.9962770842479189,
+            1
+          ]
+        },
+        "debian-policy": {
+          "n": 121,
+          "accepted": 52,
+          "errors": 52,
+          "coverage": 0.4297520661157025,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.3450488035374984,
+            0.5187784846038825
+          ],
+          "risk_ci": [
+            0.9312077638761411,
+            1
+          ]
+        },
+        "debian-project": {
+          "n": 69,
+          "accepted": 27,
+          "errors": 27,
+          "coverage": 0.391304347826087,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.28481323542735026,
+            0.5092600815702693
+          ],
+          "risk_ci": [
+            0.875444970258139,
+            1
+          ]
+        }
+      },
+      "known": {
+        "n": 3052,
+        "accepted": 2586,
+        "errors": 79,
+        "coverage": 0.8473132372214941,
+        "risk": 0.03054911059551431,
+        "coverage_ci": [
+          0.8341163679058236,
+          0.859636900569743
+        ],
+        "risk_ci": [
+          0.024581094037798262,
+          0.037909780942012195
+        ],
+        "macro_coverage": 0.6514270394877648,
+        "macro_risk": 0.14217396000218213
+      },
+      "unseen": {
+        "n": 3985,
+        "accepted": 1573,
+        "errors": 1573,
+        "coverage": 0.3947302383939774,
+        "risk": 1.0,
+        "coverage_ci": [
+          0.3796625438601915,
+          0.4100006932823417
+        ],
+        "risk_ci": [
+          0.9975638268519609,
+          1
+        ],
+        "macro_coverage": 0.4022260753337701,
+        "macro_risk": 1.0
+      },
+      "mixed": {
+        "n": 7037,
+        "accepted": 4159,
+        "errors": 1652,
+        "coverage": 0.5910189000994742,
+        "risk": 0.3972108679971147,
+        "coverage_ci": [
+          0.5794852672344176,
+          0.6024532137684712
+        ],
+        "risk_ci": [
+          0.3824410517505327,
+          0.41217039130879146
+        ],
+        "macro_coverage": 0.5268265574107674,
+        "macro_risk": 0.571086980001091
+      },
+      "goals": [
+        true,
+        true,
+        false
+      ],
+      "meets_all": false
+    },
+    "joint": {
+      "by_list": {
+        "debian-devel": {
+          "n": 1712,
+          "accepted": 1505,
+          "errors": 64,
+          "coverage": 0.8790887850467289,
+          "risk": 0.0425249169435216,
+          "coverage_ci": [
+            0.8627905367393505,
+            0.893689610844985
+          ],
+          "risk_ci": [
+            0.033441730424180575,
+            0.053937535336279645
+          ]
+        },
+        "debian-user": {
+          "n": 524,
+          "accepted": 324,
+          "errors": 4,
+          "coverage": 0.6183206106870229,
+          "risk": 0.012345679012345678,
+          "coverage_ci": [
+            0.5760074358441081,
+            0.6589115875252223
+          ],
+          "risk_ci": [
+            0.0048111824125488135,
+            0.031308284793611814
+          ]
+        },
+        "debian-mentors": {
+          "n": 800,
+          "accepted": 738,
+          "errors": 24,
+          "coverage": 0.9225,
+          "risk": 0.032520325203252036,
+          "coverage_ci": [
+            0.9018869353070239,
+            0.93907491429918
+          ],
+          "risk_ci": [
+            0.021949421699346796,
+            0.04793270500614408
+          ]
+        },
+        "debian-security": {
+          "n": 16,
+          "accepted": 5,
+          "errors": 4,
+          "coverage": 0.3125,
+          "risk": 0.8,
+          "coverage_ci": [
+            0.14164643854782352,
+            0.555956441652587
+          ],
+          "risk_ci": [
+            0.3755346297625348,
+            0.9637758913675682
+          ]
+        },
+        "debian-kernel": {
+          "n": 1181,
+          "accepted": 621,
+          "errors": 621,
+          "coverage": 0.5258255715495342,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.49730968620869226,
+            0.5541739950432407
+          ],
+          "risk_ci": [
+            0.9938521063760012,
+            1
+          ]
+        },
+        "debian-release": {
+          "n": 2614,
+          "accepted": 1248,
+          "errors": 1248,
+          "coverage": 0.4774292272379495,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.4583284201538452,
+            0.4965962756857732
+          ],
+          "risk_ci": [
+            0.9969313535722703,
+            0.9999999999999999
+          ]
+        },
+        "debian-policy": {
+          "n": 121,
+          "accepted": 60,
+          "errors": 60,
+          "coverage": 0.49586776859504134,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.40828993044758477,
+            0.58369991003132
+          ],
+          "risk_ci": [
+            0.9398281478579132,
+            0.9999999999999999
+          ]
+        },
+        "debian-project": {
+          "n": 69,
+          "accepted": 30,
+          "errors": 30,
+          "coverage": 0.43478260869565216,
+          "risk": 1.0,
+          "coverage_ci": [
+            0.3243280263513178,
+            0.5521159638472539
+          ],
+          "risk_ci": [
+            0.8864866068260369,
+            1
+          ]
+        }
+      },
+      "known": {
+        "n": 3052,
+        "accepted": 2572,
+        "errors": 96,
+        "coverage": 0.8427260812581914,
+        "risk": 0.03732503888024884,
+        "coverage_ci": [
+          0.8293801963300582,
+          0.8552102931279066
+        ],
+        "risk_ci": [
+          0.030662303721209407,
+          0.04536778662074691
+        ],
+        "macro_coverage": 0.6831023489334379,
+        "macro_risk": 0.22184773028977983
+      },
+      "unseen": {
+        "n": 3985,
+        "accepted": 1959,
+        "errors": 1959,
+        "coverage": 0.49159347553324967,
+        "risk": 1.0,
+        "coverage_ci": [
+          0.4760872289285406,
+          0.5071159139660358
+        ],
+        "risk_ci": [
+          0.9980429092714386,
+          0.9999999999999999
+        ],
+        "macro_coverage": 0.48347629401954434,
+        "macro_risk": 1.0
+      },
+      "mixed": {
+        "n": 7037,
+        "accepted": 4531,
+        "errors": 2055,
+        "coverage": 0.6438823362228222,
+        "risk": 0.45354226440079454,
+        "coverage_ci": [
+          0.6326185633302975,
+          0.6549891057023719
+        ],
+        "risk_ci": [
+          0.43909203826849524,
+          0.46807119911853295
+        ],
+        "macro_coverage": 0.5832893214764912,
+        "macro_risk": 0.6109238651448899
+      },
+      "goals": [
+        true,
+        true,
+        false
+      ],
+      "meets_all": false
+    },
+    "refer_all": {
+      "by_list": {
+        "debian-devel": {
+          "n": 1712,
+          "accepted": 0,
+          "errors": 0,
+          "coverage": 0.0,
+          "risk": null,
+          "coverage_ci": [
+            0,
+            0.0022388192107994447
+          ],
+          "risk_ci": null
+        },
+        "debian-user": {
+          "n": 524,
+          "accepted": 0,
+          "errors": 0,
+          "coverage": 0.0,
+          "risk": null,
+          "coverage_ci": [
+            0,
+            0.007277675439281561
+          ],
+          "risk_ci": null
+        },
+        "debian-mentors": {
+          "n": 800,
+          "accepted": 0,
+          "errors": 0,
+          "coverage": 0.0,
+          "risk": null,
+          "coverage_ci": [
+            0,
+            0.00477887620567577
+          ],
+          "risk_ci": null
+        },
+        "debian-security": {
+          "n": 16,
+          "accepted": 0,
+          "errors": 0,
+          "coverage": 0.0,
+          "risk": null,
+          "coverage_ci": [
+            0,
+            0.1936076805344279
+          ],
+          "risk_ci": null
+        },
+        "debian-kernel": {
+          "n": 1181,
+          "accepted": 0,
+          "errors": 0,
+          "coverage": 0.0,
+          "risk": null,
+          "coverage_ci": [
+            0,
+            0.0032421711715906916
+          ],
+          "risk_ci": null
+        },
+        "debian-release": {
+          "n": 2614,
+          "accepted": 0,
+          "errors": 0,
+          "coverage": 0.0,
+          "risk": null,
+          "coverage_ci": [
+            0,
+            0.0014674146166301625
+          ],
+          "risk_ci": null
+        },
+        "debian-policy": {
+          "n": 121,
+          "accepted": 0,
+          "errors": 0,
+          "coverage": 0.0,
+          "risk": null,
+          "coverage_ci": [
+            0,
+            0.03077069794747662
+          ],
+          "risk_ci": null
+        },
+        "debian-project": {
+          "n": 69,
+          "accepted": 0,
+          "errors": 0,
+          "coverage": 0.0,
+          "risk": null,
+          "coverage_ci": [
+            0,
+            0.05273725818904898
+          ],
+          "risk_ci": null
+        }
+      },
+      "known": {
+        "n": 3052,
+        "accepted": 0,
+        "errors": 0,
+        "coverage": 0.0,
+        "risk": null,
+        "coverage_ci": [
+          0,
+          0.0012570870814012727
+        ],
+        "risk_ci": null,
+        "macro_coverage": 0.0,
+        "macro_risk": null
+      },
+      "unseen": {
+        "n": 3985,
+        "accepted": 0,
+        "errors": 0,
+        "coverage": 0.0,
+        "risk": null,
+        "coverage_ci": [
+          0,
+          0.0009630512669785692
+        ],
+        "risk_ci": null,
+        "macro_coverage": 0.0,
+        "macro_risk": null
+      },
+      "mixed": {
+        "n": 7037,
+        "accepted": 0,
+        "errors": 0,
+        "coverage": 0.0,
+        "risk": null,
+        "coverage_ci": [
+          0,
+          0.0005455965516566735
+        ],
+        "risk_ci": null,
+        "macro_coverage": 0.0,
+        "macro_risk": null
+      },
+      "goals": [
+        false,
+        false,
+        true
+      ],
+      "meets_all": false
+    }
+  },
+  "joint_bootstrap": {
+    "known": {
+      "coverage": {
+        "valid": 10000,
+        "ci": [
+          0.6092592592592593,
+          0.9105392156862745
+        ]
+      },
+      "risk": {
+        "valid": 10000,
+        "ci": [
+          0.021052631578947368,
+          0.04780876494023904
+        ]
+      }
+    },
+    "unseen": {
+      "coverage": {
+        "valid": 10000,
+        "ci": [
+          0.47368421052631576,
+          0.5240863787375415
+        ]
+      },
+      "risk": {
+        "valid": 10000,
+        "ci": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "mixed": {
+      "coverage": {
+        "valid": 10000,
+        "ci": [
+          0.5125221350872755,
+          0.8143091206990716
+        ]
+      },
+      "risk": {
+        "valid": 10000,
+        "ci": [
+          0.09349336702463676,
+          0.8031687995124924
+        ]
+      }
+    }
+  }
+}

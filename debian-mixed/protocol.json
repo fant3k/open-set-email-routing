@@ -1,0 +1,30 @@
+{
+  "registered_utc": "2026-11-26T13:05:27.113884+00:00",
+  "known": [
+    "debian-devel",
+    "debian-user",
+    "debian-mentors",
+    "debian-security"
+  ],
+  "unseen": [
+    "debian-kernel",
+    "debian-release",
+    "debian-policy",
+    "debian-project"
+  ],
+  "source": "All monthly Debian subject indexes for all eight lists 2022-01 through 2026-09, including pagination. Exclude 404/410, fail on other errors. Group headings only. No message pages, sender metadata or raw HTML stored.",
+  "split": "Train 2022-24, known only. Validation 2025 known only. Test Jan-Sep 2026 all. All indexed months unweighted. Historical keys of all eight lists used only to prevent repeats. No W3C training data.",
+  "clean": "Use redaction and clean_subject, additionally remove literal normalized names of all eight destinations. Near-duplicate family: for >=4 distinct alphabetic tokens use sorted unique words plus a generic marker for any tokens containing digits. Otherwise exact normalized text. Within split drop entire families spanning lists, collapse same-list family to lexicographically first text. Exclude every earlier-split family even if rejected or not sampled.",
+  "sampling": "Per known training list take first 1000 retained topics ordered by SHA256 of UTF-8 text, or all if smaller. All eligible validation/test topics. No class weights.",
+  "recipe": "routing.fit_model combined, seed 41. Same choose_cutoff on known validation. Predicted-class nearest cosine to capped training anchors via frozen offline MiniLM. 10th percentile lower of confidence-accepted known validation. If none eligible refer all. Also show confidence only, validation coverage matched confidence, refer all.",
+  "outcomes": "Three original inclusive micro goals: known coverage >=70%, known accepted conditional error <=10%, unseen acceptance <=20%. Undefined risk fails. Report observed mixed coverage and accepted error, macro per-list metrics over defined rates and micro counts. Per-list descriptive 95% Wilson intervals and list-cluster stratified percentile bootstrap for primary pooled rates (10000 resamples, seed 41). Fixed panel; not a production prior.",
+  "sha256": {
+    "routing.py": "4dafea417c1e86ad84eb1216e4e3d1741afea87b170791b8ecbe284d0129196c",
+    "label_budget.py": "15882c74e3944aa224566f6558e78262013805290773b10f6a4f020d2f042323",
+    "collect.py": "787f419a4c2fb061173b3c2cd6852b2fc8eeae165a08fdfa908fec8c5d23702a",
+    "independent-mail/control.py": "424d17cf5bd334703714657015dc14546954db088adae3ea9ec1eef1a4d7045d",
+    "open_set.py": "8a78b1f007f8e76392837d184086e7c5b3e6b138a63c181f0d04a932e98be95a",
+    "data/encoder/model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+    "data/encoder/tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  }
+}

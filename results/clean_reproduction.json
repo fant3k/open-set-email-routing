@@ -1,0 +1,40 @@
+{
+  "platform": "macOS arm64",
+  "clean_queue_jobs": 12,
+  "identical_archive_hashes": true,
+  "identical_yearly_corpus_counts": true,
+  "differing_predictions": {
+    "2019": {
+      "majority": 0,
+      "keywords": 0,
+      "word": 0,
+      "combined": 0,
+      "tagged": 0,
+      "shuffled": 2
+    },
+    "2022": {
+      "majority": 0,
+      "keywords": 0,
+      "word": 0,
+      "combined": 0,
+      "tagged": 0,
+      "shuffled": 1
+    },
+    "2025": {
+      "majority": 0,
+      "keywords": 0,
+      "word": 0,
+      "combined": 0,
+      "tagged": 0,
+      "shuffled": 0
+    }
+  },
+  "max_abs_label_budget_f1_difference": {
+    "word_char": 0.0,
+    "encoder_linear": 0.0013121927987996829,
+    "encoder_centroid": 0.0
+  },
+  "identical_open_set_operating_counts": true,
+  "same_serialized_model_hash": false,
+  "full_reproduction": true
+}

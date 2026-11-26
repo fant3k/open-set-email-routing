@@ -1,0 +1,7 @@
+# Label efficiency extension
+
+Registered during archive collection, before fitting any email models. Use the 2025 deployment only. A model used in this extension was released after the earliest historical deployments, so the early folds are outside this comparison.
+
+Can a frozen sentence encoder improve routing when only a few historical subjects per destination have labels? For each of five seeds and each affordable budget from 4, 16, 64, 256 examples per destination, uniformly sample within the same historical training classes. Use nested samples across budgets within each seed and the exact same labeled rows for all methods. Train and test on cleaned text. Keep 2024 out of training. Report future macro-F1 and variation across seeds. Also fit all historical labels under their natural class prevalence.
+
+Compare the supervised word + character TF-IDF classifier with a logistic classifier on frozen, unit-normalized all-MiniLM-L6-v2 sentence embeddings. Also compare an embedding nearest-centroid classifier at each budget. Training and test subjects are embedded independently. Neither labels nor test corpus statistics influence the encoder. The pretrained weights benefit from external text; corpus exposure to historical public posts is unknown. Balanced sampling changes class priors. This study makes no claim that the external pretraining corpora or original weights were available in 2012.
